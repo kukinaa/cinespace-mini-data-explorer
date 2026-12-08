@@ -8,7 +8,7 @@ with open("data/cinema.json", "r") as file:
     print(data["booking_data"]["customer_name"])
     print(data["booking_data"]["movie_title"])
     print(data["booking_data"]["ticket_quantity"])
-# ini kalo nested gittu yg ada didalam yaaa, jadi lebih masuk ke datanya
+# ini kalo nested gittu yg ada di dalam yaaa, jadi lebih masuk ke datanya
     print(f'-'*20)
     print(data["movie_list"])
     print(data["movie_list"][0])
@@ -16,3 +16,25 @@ with open("data/cinema.json", "r") as file:
     print(f'-'*20)
     print(data["movie_list"][0:3])
     print(data["movie_list"][6:9])
+    print(f'-'*20)
+    print(data["movie_genres"].count("Animation"))
+    print(f'-'*20)
+    print(data["movie_list"]*2)
+    print(f'-'*20)
+    print(data["afternoon_movies"] + data["night_movies"])
+    print(f'-'*20)
+    print(data["movie_list"] in ["Joker"]) #posisi tertukar!
+    
+    print("Joker" in data["movie_list"])
+    print("Titanic" not in data["movie_list"])
+    print(f'-'*20)
+    print(len(data["studio_data"]))
+    print(data["studio_data"]["studio_2"]["capacity"], "-data kapasitas studio 2")
+    print(f'-'*20)
+
+    data["studio_data"]["studio_4"] = {
+        "name": "Studio 4",
+        "capacity": 120,
+        "type": "IMAX"
+    }
+    print(data["studio_data"]["studio_4"])
