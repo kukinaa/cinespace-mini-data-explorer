@@ -38,3 +38,27 @@ with open("data/cinema.json", "r") as file:
         "type": "IMAX"
     }
     print(data["studio_data"]["studio_4"])
+    
+    data["studio_data"]["studio_5"] = {
+        "name": "Studio 5",
+        "capacity": 120,
+        "type": "IMAX"
+    }
+    print(data["studio_data"]["studio_5"])
+
+    data["studio_data"]["studio_2"]["capacity"] = 90
+    print("Studio 2 new capacity: ", data["studio_data"]["studio_2"]["capacity"])
+
+    with open("data/cinema.json", "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
+
+    print(data["studio_data"]["studio_2"]["capacity"])
+
+    # menghapus data
+    # del data["studio_data"]["studio_5"]
+    with open("data/cinema.json", "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
+
+
+    print(f'-'*20)
+    print('BOOKING MANAGEMENT') 

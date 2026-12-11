@@ -1,62 +1,74 @@
 {
-  "cinema_name": "CineSpace",
-  "location": "Bandung",
-
-  "movie_list": [
-    "Avatar",
-    "Interstellar",
-    "The Batman",
-    "Inside Out",
-    "Frozen",
-    "Moana",
-    "Joker",
-    "Coco",
-    "Dune"
-  ],
-
-  "movie_genres": [
-    "Sci-Fi",
-    "Sci-Fi",
-    "Action",
-    "Animation",
-    "Animation",
-    "Animation",
-    "Crime",
-    "Animation",
-    "Sci-Fi"
-  ],
-
-  "afternoon_movies": ["Avatar", "Inside Out", "Moana"],
-
-  "night_movies": ["Interstellar", "The Batman", "Dune"],
-
-  "studio_data": {
-    "studio_1": {
-      "name": "Studio 1",
-      "capacity": 100,
-      "type": "Regular"
+    "cinema_name": "CineSpace",
+    "location": "Bandung",
+    "movie_list": [
+        "Avatar",
+        "Interstellar",
+        "The Batman",
+        "Inside Out",
+        "Frozen",
+        "Moana",
+        "Joker",
+        "Coco",
+        "Dune"
+    ],
+    "movie_genres": [
+        "Sci-Fi",
+        "Sci-Fi",
+        "Action",
+        "Animation",
+        "Animation",
+        "Animation",
+        "Crime",
+        "Animation",
+        "Sci-Fi"
+    ],
+    "afternoon_movies": [
+        "Avatar",
+        "Inside Out",
+        "Moana"
+    ],
+    "night_movies": [
+        "Interstellar",
+        "The Batman",
+        "Dune"
+    ],
+    "studio_data": {
+        "studio_1": {
+            "name": "Studio 1",
+            "capacity": 100,
+            "type": "Regular"
+        },
+        "studio_2": {
+            "name": "Studio 2",
+            "capacity": 90,
+            "type": "Premium"
+        },
+        "studio_3": {
+            "name": "Studio 3",
+            "capacity": 100,
+            "type": "Regular"
+        },
+        "studio_4": {
+            "name": "Studio 4",
+            "capacity": 120,
+            "type": "IMAX"
+        },
+        "studio_5": {
+            "name": "Studio 5",
+            "capacity": 120,
+            "type": "IMAX"
+        }
     },
-    "studio_2": {
-      "name": "Studio 2",
-      "capacity": 80,
-      "type": "Premium"
-    },
-    "studio_3": {
-      "name": "Studio 3",
-      "capacity": 100,
-      "type": "Regular"
+    "booking_data": {
+        "transaction_code": "INV-204",
+        "customer_name": "Kina",
+        "movie_title": "Interstellar",
+        "ticket_type": "VIP",
+        "ticket_quantity": 2,
+        "ticket_price": 75000,
+        "movie_rating": 8.5,
+        "is_paid": true,
+        "note": null
     }
-  },
-
-  "booking_data": {
-    "transaction_code": "INV-204",
-    "customer_name": "Kina",
-    "movie_title": "Interstellar",
-    "ticket_type": "VIP",
-    "ticket_quantity": 2,
-    "ticket_price": 75000,
-    "movie_rating": 8.5,
-    "is_paid": true,
-    "note": null
-  }
 }
