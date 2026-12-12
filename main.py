@@ -74,4 +74,17 @@ with open("data/cinema.json", "r") as file:
     total_payment = data["booking_data"]["ticket_quantity"] * data["booking_data"]["ticket_price"]
     print(total_payment)
     print("Payment Status: ", data["booking_data"]["is_paid"])
+    print(f'#'*30)
+
+    print(f'='*30)
+    print("CINESPACE OVERVIEW")
     print(f'-'*30)
+    print("Cinema Name: ", data["cinema_name"])
+    print("Location: ", data["location"])
+    print(" ")
+    print("Total Movies: ", len(data["movie_list"]))
+    print("Total Studios: ", len(data["studio_data"]))
+    print("Animation Movies: ", data["movie_genres"].count("Animation"))
+    print("Joker Availble: ", "Joker" in data["movie_list"])
+    print("Titanic Not Avaible: ", "Titanic" not in data["movie_list"])
+    print(f'='*30)
