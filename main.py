@@ -60,5 +60,18 @@ with open("data/cinema.json", "r") as file:
         json.dump(data, file, indent=4)
 
 
-    print(f'-'*20)
-    print('BOOKING MANAGEMENT') 
+    print(f'='*30)
+    print('BOOKING MANAGEMENT AND SUMMARY')
+    print(f'='*30)
+
+    print("Customer Name: ", data["booking_data"]["customer_name"])
+    print("Movie Title: ", data["booking_data"]["movie_title"])
+    print("Ticket Type: ", data["booking_data"]["ticket_type"])
+    print("Ticket Quantity: ", data["booking_data"]["ticket_quantity"])
+    print(f'-'*30)
+    print("Ticket Price: ", data["booking_data"]["ticket_price"])
+    print("Calculate Total Payment")
+    total_payment = data["booking_data"]["ticket_quantity"] * data["booking_data"]["ticket_price"]
+    print(total_payment)
+    print("Payment Status: ", data["booking_data"]["is_paid"])
+    print(f'-'*30)
